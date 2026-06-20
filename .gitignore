@@ -1,0 +1,5 @@
+__pycache__/
+.streamlit/
+.env
+temp_report.pdf
+*.pdf
